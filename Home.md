@@ -29,6 +29,20 @@ OLLED สามารถเชื่อมต่อได้ทั้งใน�
 `SHT1x sht1x(dataPin, clockPin);`
 
 
+# ReadTemperature and Humidity
+
+SHT11 สามารถอ่านค่าอุณหภูมิแแล้วreturnออกมาเป็นค่าfloatได้ 
+
+`float tempC = sht1x.readTemperatureC();`
+
+`float humidity = sht1x.readHumidity);`
+
+# Display Value on OLED
+
+เราสามารถนำค่าจากsensorมาแสดงบนจอOLEDได้
+
+
+
 
 
 
