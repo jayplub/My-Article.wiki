@@ -21,6 +21,19 @@ OLLED สามารถเชื่อมต่อได้ทั้งใน�
 ``#define OLED_RESET 13``
 ``Adafruit_SSD1306 display(OLED_MOSI, OLED_CLK, OLED_DC, OLED_RESET, OLED_CS);``
 
+เช่นเดียวกันกับ SHT11 ที่เป็น I2C เราสามารถกำหนด SCL และ SDA ได้เช่นกัน
+
+`#include <SHT1x.h>`
+`#define dataPin 10`
+`#define clockPin 11`
+`SHT1x sht1x(dataPin, clockPin);`
+
+
+
+
+
+
+
 
 
 
