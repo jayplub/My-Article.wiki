@@ -3,12 +3,12 @@
 
 1. Adafriut SSD 1306
 
-2.	Adafriut GFX
+2.Adafriut GFX
 
 ซึ่งทั้งสองอันนี้เป็น Library ของ OLED display สามารถติดตั้งผ่าน Arduino IDE ได้เลย โดยเปิดโปรแกรมแล้วเข้าไปที่
 Sketch > Include library > Manage library  search ชื่อ library แล้วกด install ได้เลย
 
-3. SHT 1x – master   เป็น library ของ temperature sensor
+3.  SHT 1x – master   เป็น library ของ temperature sensor
 
 # Usage
 
@@ -41,6 +41,22 @@ SHT11 สามารถอ่านค่าอุณหภูมิแแล�
 
 เราสามารถนำค่าจากsensorมาแสดงบนจอOLEDได้
 
+void readValue(void) {
+
+   temp_c = sht1x.readTemperatureC();
+  humidity = sht1x.readHumidity();
+ 
+  display.setTextSize(2); // กำหนดขนาดตัวอักษร
+  display.setTextColor(WHITE); // กำหนดสีตัวอักษร
+  
+  display.setCursor(0,0); // กำหนดตำแหน่งที่จะแสดง (x,y)
+  display.clearDisplay();
+  display.println(F("Temp")); // ข้อความที่จะแสดง
+  display.display();
+  display.setCursor(50,0);
+  display.println(temp_c);
+  display.setCursor(120,0);
+  display.println("C");
 
 
 
