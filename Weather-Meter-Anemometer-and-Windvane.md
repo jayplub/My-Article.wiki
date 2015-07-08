@@ -5,12 +5,13 @@ weathermeter ใช้วัดความเร็วลม(Anemometer) แล
 #Anemometer
 
 การวัดความเร็วลมใช้หลักการของสวิตซ์ เมื่อใบพัดหมุนถึงจุดๆหนึ่งจะทำให้สวิตซืทำงาน ซึ่งความเร็วลมประมาณ 2.4km/h จะทำให้สวิซต์ทำงาน 1 ครั้ง ในเวลา 1 วินาที
-         #include <TimerOne.h>
-         int analogPin = A0;     // potentiometer wiper (middle terminal) connected to analog pin 3
-         int val = 0;  
-         int count = 0;
-         float velocity=0;
-         int check=0;
+
+        #include <TimerOne.h>
+        int analogPin = A0;     // potentiometer wiper (middle terminal) connected to analog pin
+        int val = 0;  
+        int count = 0;
+        float velocity=0;
+        int check=0;
 
         void setup(){
 
